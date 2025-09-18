@@ -4,7 +4,7 @@
 
 </div>
 
-Code behind the work "Fine-tuning foundational model for temporal knowledge graph reasoning", under review.
+Code behind the work "Fine-tuning foundational model for temporal knowledge graph reasoning", accepted at the "New Frontiers in Mining Complex Patterns" workshp @ ECML PKDD 2025
 
 ## Original ULTRA repository ##
 
